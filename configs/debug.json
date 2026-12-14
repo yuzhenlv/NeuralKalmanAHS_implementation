@@ -1,0 +1,11 @@
+{
+  "sample_rate": 16000,
+  "hop": 64,
+  "samples": 8192,
+  "delay": 2400,
+  "gain": 2,
+  "seed": 7,
+  "transition": 0.9999,
+  "alpha": 0.5,
+  "smoothing": 0.9
+}

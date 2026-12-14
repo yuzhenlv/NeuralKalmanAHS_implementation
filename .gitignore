@@ -1,0 +1,10 @@
+/data/
+/checkpoints/
+/experiments
+
+*.pyc
+*.zip
+*.tar
+*.gz
+*.wav
+__pycache__/

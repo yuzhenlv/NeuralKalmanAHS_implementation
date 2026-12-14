@@ -1,0 +1,12 @@
+{
+  "highpass_hz": 100,
+  "highpass_order": 2,
+  "gain": 1.7847284078598022,
+  "onset": {
+    "detected": true,
+    "onset_s": 2.65,
+    "confirmed_s": 2.9,
+    "frequency_hz": 300.0
+  },
+  "criterion": "4 frames: >=0.5 dB growth per 50 ms, frequency drift <=20 Hz, 3-bin power fraction >=0.4, feedback RMS > target RMS and 1e-8"
+}

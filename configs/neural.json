@@ -1,0 +1,26 @@
+{
+  "sample_rate": 16000,
+  "fft_size": 128,
+  "hop": 64,
+  "bins": 65,
+  "reference_net": {
+    "input": "concat(abs(Y_m), abs(E_m))",
+    "hidden_size": 300,
+    "num_layers": 2,
+    "bidirectional": false,
+    "output_activation": "sigmoid"
+  },
+  "observation_cov_net": {
+    "input": "abs(E_m)",
+    "hidden_size": 65,
+    "output_activation": "sigmoid"
+  },
+  "process_cov_net": {
+    "input": "abs(W_m) before Kalman update",
+    "hidden_size": 65,
+    "output_activation": "sigmoid"
+  },
+  "state_initialization": "zeros",
+  "parameter_initialization": "PyTorch module default; record experiment seed",
+  "reference_phase": "microphone phase"
+}

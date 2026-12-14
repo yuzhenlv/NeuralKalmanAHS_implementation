@@ -1,0 +1,18 @@
+{
+  "mode": "fixed_batch_overfit",
+  "seed": 20261120,
+  "sample_rate": 16000,
+  "hop": 64,
+  "batch_size": 2,
+  "steps": 80,
+  "learning_rate": 0.001,
+  "dtype": "float32",
+  "device": "cpu",
+  "threads": 1,
+  "loss": "magnitude_mae_full_windows",
+  "target": "full_near_convolution",
+  "acoustic_tail": "excluded",
+  "gradient_clipping": null,
+  "truncated_bptt": false,
+  "acceptance_final_initial_ratio": 0.7
+}
